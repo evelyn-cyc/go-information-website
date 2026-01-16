@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Go Information Website | Japanese Go Association</title>
+    <script
+      type="text/javascript"
+      src="https://www.gstatic.com/charts/loader.js"
+    ></script>
+    <script type="text/javascript">
+      google.charts.load("current", { packages: ["corechart"] });
+      google.charts.setOnLoadCallback(drawChart);
+
+      function drawChart() {
+        var data = google.visualization.arrayToDataTable([
+          ["Title match", "Price money (¥)"],
+          ["Kisei", 45000000],
+          ["Judan", 7000000],
+          ["Gosei", 8000000],
+          ["Meijin", 30000000],
+          ["Oza", 14000000],
+          ["Tengen", 13000000],
+        ]);
+
+        var options = {
+          title: "Prize money (¥) for each title match",
+        };
+
+        var chart = new google.visualization.PieChart(
+          document.getElementById("piechart")
+        );
+
+        chart.draw(data, options);
+      }
+    </script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="top">
+        <h1>Go (Game) Knowledge</h1>
+        <h3>
+          Go is an abstract strategy board game for two players in which the aim
+          is to fence off more territory than the opponent. The game was
+          invented in China more than 2,500 years ago and is believed to be the
+          oldest board game continuously played to the present day.
+        </h3>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="./index.html">Home page</a></li>
+          <li><a href="./korea.html">Korean Go</a></li>
+          <li><a class="active" href="#">Japanese Go</a></li>
+          <li><a href="./china.html">Chinese Go</a></li>
+          <li><a href="./taiwan.html">Taiwanese Go</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <div class="japan">
+          <div class="image">
+            <img
+              src="./images/Nihon_Ki-in_Headquarter_(2016-05-05)_5.jpg"
+              alt="Ki-in headquarter in Japan"
+            />
+          </div>
+          <div class="info">
+            <p>
+              The Nihon Ki-in (Japanese: 一般公益法人日本棋院 /
+              いっぱんこうえきほうじん にほんきいん, Ippan Kōeki Hōjin Nihon
+              Ki-in) is the largest Go management organization in Japan and is
+              responsible for managing various information related to Go. Its
+              headquarters is located in Chiyoda, Tokyo, and it also has
+              headquarters in Nagoya and Osaka that oversee the Chubu and Kansai
+              regions. Currently, the Nihon Ki-in has approximately 300
+              professional Go players under its jurisdiction.
+            </p>
+            <p>
+              The Nihon Ki-in was established in 1924 through the merger of
+              several major private Go organizations of the time, with support
+              from Tokugawa Iesato, who served as the honorary chairman. After
+              its establishment, it later absorbed other Go organizations such
+              as Hoensha and Kiseisha, as well as individual professional
+              players. In 1950, Go Seigen (Wu Qingyuan) resigned from the Kansai
+              branch of the Nihon Ki-in and founded the Kansai Ki-in.
+            </p>
+            <p>Go organizations:</p>
+            <ul>
+              <li>Tokyo Head Office</li>
+              <li>Kansai Head Office</li>
+              <li>Chubu Head Office</li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <div class="competition">
+          <div class="text">
+            <h3>Nihon Ki-in Title Matches</h3>
+            <p>
+              The seven major titles of the Nihon Ki-in include: Kisei, Judan,
+              Honinbo, Meijin, Oza, Tengen, and Gosei.Among them, the three
+              titles with the highest prize money are Kisei, Meijin, and
+              Honinbo. If a player holds all three of these titles at the same
+              time, it is called achieving the “Grand Triple Crown.”
+              Professional Go players compete in many tournaments, but what is
+              the difference between the seven major title matches and other
+              tournaments?
+            </p>
+            <p>
+              The biggest feature of the seven major title matches is that all
+              players are eligible to participate. Of course, the methods for
+              determining challengers differ. For example, in the Meijin and
+              Honinbo tournaments, players must first pass preliminary rounds to
+              enter the league. Entering the league itself is proof that a
+              player is a top-tier professional.
+            </p>
+            <p>Prize money for each title match:</p>
+            <ul>
+              <li>Kisei: ¥45 million</li>
+              <li>Judan: ¥7 million</li>
+              <li>Honinbo: ¥28 million</li>
+              <li>Gosei: ¥8 million</li>
+              <li>Meijin: ¥30 million</li>
+              <li>Oza: ¥14 million</li>
+              <li>Tengen: ¥13 million</li>
+            </ul>
+          </div>
+          <div id="piechart"></div>
+        </div>
+      </section>
+    </main>
+    <script
+      color="0,0,0"
+      opacity="0.3"
+      zIndex="-2"
+      count="99"
+      src="https://cdnjs.cloudflare.com/ajax/libs/canvas-nest.js/2.0.4/canvas-nest.js"
+      integrity="sha512-P+NGabN/TJDOnCVOFJO+E06TBm4i+M8dTT91lWg/8UpwLrzicEXIypmABPpA47D0x6r+yxFHjYIZKWhc1h7xlQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+  </body>
+</html>
